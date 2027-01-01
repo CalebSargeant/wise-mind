@@ -44,7 +44,7 @@ jobs:
         run: npm test
 
       - name: Deploy
-        uses: MagmaMoose/tremvok@cc1203325b6b7d5a79237410c7ecee186fbd99c1 # v2.22.1
+        uses: MagmaMoose/tremvok@41d9cbc91be66f93957b437d0f0de788edceae63 # v2.23.0
         with:
           target: cloudflare-workers
           checkout: false
